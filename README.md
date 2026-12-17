@@ -1,26 +1,6 @@
-<p align="center">
-  <img src="blossom-logomark.svg" width="66" alt="Blossom">
-</p>
+# Friday Dev Call
 
-<h1 align="center">Blossom · Friday Dev Call</h1>
+The agenda page now runs as a Google Apps Script web app (blossom.ag accounts only) and saves open items and past weeks to the Sheet "Friday Dev Call - Open Items" in Blossom › Blossom Dev › Standup_Meetings.
 
-<p align="center">
-  <strong><a href="https://blossom-ag.github.io/blossom-friday-dev-call/">Open the live agenda →</a></strong>
-</p>
-
-The clickable agenda for the weekly Friday developer call. Run it top to bottom and check items off as you go.
-
-1. **Stand-up.** Each developer (Frans, Jeremy) covers what they did yesterday, what they're doing today, and anything blocking them.
-2. **Every week.** The routine items, in this order: Triage → in-flight review → review queue → next-cycle planning → estimates → status hygiene → close-out → initiatives & projects health. Estimates use the Fibonacci scale (1–21).
-3. **Open items.** Add topics during the week with the box on the page. Unchecked items carry over to the next Friday; checked ones are archived when you tap **Finish & save**.
-
-- ✅ Clickable rows and a progress bar.
-- 🗓️ Checks clear automatically each new week.
-- 💾 **Finish & save** keeps a **Past weeks** history.
-- 📴 No login and no backend. Everything saves in the browser on the device you use, so add open items on the same computer you run the call from.
-
-Monday prep (initiative health and scorecard numbers) lives at [Monday Prep](https://blossom-ag.github.io/blossom-monday-checklist/).
-
----
-
-<sub>Static single-page site served via GitHub Pages · <code>noindex</code> · Blossom green <code>#006838 / #39b54a / #d7df23</code>.</sub>
+- This GitHub page only forwards to the new link.
+- `apps-script-Code.gs` is a copy of the script in the Sheet's Apps Script project ("Friday Dev Call"). To change the page, edit it there, then Deploy › Manage deployments › edit › New version.
